@@ -20,3 +20,14 @@ Now the user's computer shows up in Intune
 
 <img width="1127" height="56" alt="Screenshot 2026-12-09 154709" src="https://github.com/user-attachments/assets/6f817c4c-9dfe-4ae5-ba55-5b0a5eeadede" />
 
+Compliance policies: 
+
+These are meant to mark devices which aren't meeting policy. They do not block users from logging in, but they do flag devices. The users' device below is marked non-compliant because it does not have a firewall turned on.  
+<img width="1571" height="492" alt="Screenshot 2026-12-10 113204" src="https://github.com/user-attachments/assets/cd2da008-4dac-4c5d-a5c9-db9458c62046" />
+
+Then if the user turns on the firewall, as displayed below. The device then becomes compliant.
+<img width="261" height="326" alt="Screenshot 2026-12-10 113418" src="https://github.com/user-attachments/assets/b709fad4-53ae-430a-918d-8bd8909d504b" />
+
+<img width="1457" height="627" alt="Screenshot 2026-12-29 102857" src="https://github.com/user-attachments/assets/fbf02635-d0e5-4961-aca8-dff9aafaf612" />
+
+
