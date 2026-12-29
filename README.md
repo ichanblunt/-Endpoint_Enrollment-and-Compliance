@@ -26,6 +26,7 @@ These are meant to mark devices which aren't meeting policy. They do not block u
 <img width="1571" height="492" alt="Screenshot 2026-12-10 113204" src="https://github.com/user-attachments/assets/cd2da008-4dac-4c5d-a5c9-db9458c62046" />
 
 Then if the user turns on the firewall, as displayed below. The device then becomes compliant.
+
 <img width="261" height="326" alt="Screenshot 2026-12-10 113418" src="https://github.com/user-attachments/assets/b709fad4-53ae-430a-918d-8bd8909d504b" />
 
 <img width="1457" height="627" alt="Screenshot 2026-12-29 102857" src="https://github.com/user-attachments/assets/fbf02635-d0e5-4961-aca8-dff9aafaf612" />
